@@ -1,4 +1,4 @@
-import { ArchiveError, Reader } from "@ritsuwastaken/farchive";
+import { ArchiveError, Reader } from "@l2ts/farchive";
 import { lazyClasses, maxTextureHeader, textureCompressionVersion } from "./constants.ts";
 import { PackageError } from "./error.ts";
 import { className, path } from "./objects.ts";

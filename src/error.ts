@@ -1,4 +1,4 @@
-import { ArchiveError } from "@ritsuwastaken/farchive";
+import { ArchiveError } from "@l2ts/farchive";
 
 export class PackageError extends ArchiveError {
   constructor(message: string, offset = -1) {

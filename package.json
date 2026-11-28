@@ -1,5 +1,5 @@
 {
-    "name": "@ritsuwastaken/upackage",
+    "name": "@l2ts/upackage",
     "version": "1.1.1",
     "description": "read, edit and write unreal engine 1 and 2 packages",
     "type": "module",
@@ -29,7 +29,7 @@
     "license": "Unlicense",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/ritsuwastaken/upackage.git"
+        "url": "git+https://github.com/l2ts/upackage.git"
     },
     "engines": {
         "node": ">=22"
@@ -40,7 +40,7 @@
         "prepack": "npm run build"
     },
     "dependencies": {
-        "@ritsuwastaken/farchive": "^1.0.4"
+        "@l2ts/farchive": "^1.0.4"
     },
     "devDependencies": {
         "@types/node": "^22.20.5",

@@ -1,4 +1,4 @@
-import { Reader, Writer } from "@ritsuwastaken/farchive";
+import { Reader, Writer } from "@l2ts/farchive";
 import { defaultNameFlags, maxPathDepth } from "./constants.ts";
 import { PackageError } from "./error.ts";
 import type { Export, Import, ObjectRef, Package, TextBuffer } from "./types.ts";

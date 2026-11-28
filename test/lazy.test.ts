@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
-import { Writer } from "@ritsuwastaken/farchive";
+import { Writer } from "@l2ts/farchive";
 import { addName, build, className, parse, PackageError, relocateSound, relocateTexture, type Package, type Relocator } from "../src/index.ts";
 
 const packageWith = (cls: string): Package => {

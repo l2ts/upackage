@@ -1,4 +1,4 @@
-import { Reader, Writer } from "@ritsuwastaken/farchive";
+import { Reader, Writer } from "@l2ts/farchive";
 import { arrayIndex, binaryStructs, defaultNameFlags, objectFlags, propertyTag, propertyTypes, taggedStructsSince } from "./constants.ts";
 import { PackageError } from "./error.ts";
 import { className, nameOf } from "./objects.ts";

@@ -1,4 +1,4 @@
-import { ArchiveError, packageTag, Reader, versions, Writer } from "@ritsuwastaken/farchive";
+import { ArchiveError, packageTag, Reader, versions, Writer } from "@l2ts/farchive";
 import { minVersion } from "./constants.ts";
 import { PackageError } from "./error.ts";
 import { placeExport } from "./lazy.ts";

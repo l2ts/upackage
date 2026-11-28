@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
-import { packageTag } from "@ritsuwastaken/farchive";
+import { packageTag } from "@l2ts/farchive";
 import { addName, build, className, findExport, parse, path, PackageError, scriptTexts, setScriptText, stripScriptText, writeTextBuffer, type Package } from "../src/index.ts";
 
 const sample = (): Package => {
